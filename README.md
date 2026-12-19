@@ -57,7 +57,7 @@ Gemeinsam im Rahmen der Weiterbildung zum Systemadministrator & Cloud Engineer u
 - Aktuell **ONLINE**
 
 
-[Projektadresse: ernteretter.de](https://ernteretter.de)
+[Projektadresse: ernteretter.de]([https://ernteretter.de](https://www.ernteretter.de))
 
 ### ☕ cookino-shop.de — Web-Frontend & AWS-Deployment
 
