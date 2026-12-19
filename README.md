@@ -54,8 +54,8 @@ Aktuell vertiefe ich mein Wissen insbesondere in Linux, AWS, Netzwerktechnik sow
 Gemeinsam im Rahmen der Weiterbildung zum Systemadministrator & Cloud Engineer umgesetzt.
 
 - Abschlussprojekt der Weiterbildung bei der Syntax GmbH
-- Aktuell **offline**
-- Eine Wiederveröffentlichung mit anschließender Weiterentwicklung ist geplant
+- Aktuell **ONLINE**
+
 
 [Projektadresse: ernteretter.de](https://ernteretter.de)
 
