@@ -95,7 +95,7 @@ Praktische Übungen und eigene Lernprojekte rund um Administration und Automatis
 
 ## 📫 Kontakt
 
-Am besten erreichst du mich über GitHub: **[@bendixsteffen](https://github.com/bendixsteffen)**.
+Am besten erreichst du mich über LinkedIn: **[@bendixsteffen](https://www.linkedin.com/in/bendix-steffen-407789452/)**.
 
 ---
 
